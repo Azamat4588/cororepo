@@ -1,0 +1,6 @@
+torch
+ultralytics==8.4.225
+segmentation-models-pytorch==0.6.0
+opencv-python
+numpy
+scipy

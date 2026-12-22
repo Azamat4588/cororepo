@@ -1,0 +1,74 @@
+{
+ "sten_train__syntax_train": {
+  "n_sten": 1000,
+  "n_syn": 1000,
+  "exact_file": 0,
+  "exact_pixels": 0,
+  "near_dhash_le10": 249,
+  "same_filename": 1000
+ },
+ "sten_train__syntax_val": {
+  "n_sten": 1000,
+  "n_syn": 200,
+  "exact_file": 0,
+  "exact_pixels": 0,
+  "near_dhash_le10": 72,
+  "same_filename": 200
+ },
+ "sten_train__syntax_test": {
+  "n_sten": 1000,
+  "n_syn": 300,
+  "exact_file": 0,
+  "exact_pixels": 0,
+  "near_dhash_le10": 0,
+  "same_filename": 300
+ },
+ "sten_val__syntax_train": {
+  "n_sten": 200,
+  "n_syn": 1000,
+  "exact_file": 0,
+  "exact_pixels": 0,
+  "near_dhash_le10": 19,
+  "same_filename": 200
+ },
+ "sten_val__syntax_val": {
+  "n_sten": 200,
+  "n_syn": 200,
+  "exact_file": 0,
+  "exact_pixels": 0,
+  "near_dhash_le10": 1,
+  "same_filename": 200
+ },
+ "sten_val__syntax_test": {
+  "n_sten": 200,
+  "n_syn": 300,
+  "exact_file": 0,
+  "exact_pixels": 0,
+  "near_dhash_le10": 0,
+  "same_filename": 200
+ },
+ "sten_test__syntax_train": {
+  "n_sten": 300,
+  "n_syn": 1000,
+  "exact_file": 0,
+  "exact_pixels": 0,
+  "near_dhash_le10": 0,
+  "same_filename": 300
+ },
+ "sten_test__syntax_val": {
+  "n_sten": 300,
+  "n_syn": 200,
+  "exact_file": 0,
+  "exact_pixels": 0,
+  "near_dhash_le10": 0,
+  "same_filename": 200
+ },
+ "sten_test__syntax_test": {
+  "n_sten": 300,
+  "n_syn": 300,
+  "exact_file": 123,
+  "exact_pixels": 123,
+  "near_dhash_le10": 123,
+  "same_filename": 300
+ }
+}

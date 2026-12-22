@@ -1,0 +1,16 @@
+{
+ "config": {
+  "iou": 0.5,
+  "w_unet": 0.3,
+  "tta": false,
+  "alpha": 0.6
+ },
+ "yolo_filter": "raw",
+ "yolo_imgsz": 640,
+ "unet_filter": "raw",
+ "unet_size": 512,
+ "unet_seg_thr": 0.3,
+ "unet_min_area": 20,
+ "vessel_filter": "raw",
+ "gate_f0": 0.1
+}
