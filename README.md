@@ -7,6 +7,9 @@ Code and result files for the article by Quchqorov, Kurniawan, Masharipova and C
 - `code/01_predict_main.py`: runs YOLOv8n, the stenosis U-Net and the vessel U-Net on the ARCADE stenosis val/test images and caches the predictions.
 - `code/02_experiments_main.py`: fusion comparison, cluster statistics, operating points, gate and mask-to-box sensitivity (reads the cache).
 - `code/03_ensemble_bootstrap.py`: five-member ensemble and its paired bootstrap intervals.
+- `code/reviewer.py`: helper module imported by the scripts above (data loading, fusion variants, gate, evaluation, ensemble experiments). Comments and some labels are in Uzbek.
+- `code/04_vessel_mask_quality.py`: vessel-mask quality in lesion-centred windows (Section 4.3); output `results/vessel_mask_quality.json`.
+- `results/five_seed_summary.csv`: per-seed test results of the five-seed repetition (Table 4b of the article), transcribed from the article and rounded to three decimals. The raw per-seed output files of the Kaggle runs are not part of this repository, and the library versions of those runs were not recorded.
 - `configs/hybrid_config.json`: fusion parameters. `results/`: original GPU result file and the outputs of the scripts above, including the image-overlap check between the vessel and stenosis tasks.
 
 ## Data and weights
