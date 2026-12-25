@@ -9,7 +9,7 @@ Code and result files for the article by Quchqorov, Kurniawan, Masharipova and C
 - `code/03_ensemble_bootstrap.py`: five-member ensemble and its paired bootstrap intervals.
 - `code/reviewer.py`: helper module imported by the scripts above (data loading, fusion variants, gate, evaluation, ensemble experiments). Comments and some labels are in Uzbek.
 - `code/04_vessel_mask_quality.py`: vessel-mask quality in lesion-centred windows (Section 4.3); output `results/vessel_mask_quality.json`.
-- `results/five_seed_summary.csv`: per-seed test results of the five-seed repetition (Table 4b of the article), transcribed from the article and rounded to three decimals. The raw per-seed output files of the Kaggle runs are not part of this repository, and the library versions of those runs were not recorded.
+- `results/five_seed_summary.csv`: per-seed test results of the five-seed repetition (Table 4b of the article), the summary file produced by the Kaggle run, at full precision (the article reports three decimals). The raw per-seed output files are not part of this repository, and the library versions of those runs were not recorded.
 - `configs/hybrid_config.json`: fusion parameters. `results/`: original GPU result file and the outputs of the scripts above, including the image-overlap check between the vessel and stenosis tasks.
 
 ## Data and weights
